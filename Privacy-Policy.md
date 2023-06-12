@@ -1,5 +1,5 @@
 ## Introduction
-This privacy policy ("Policy") describes how ByteEncode ("ByteEncode", "we", "us" or "our") collects, protects and uses the personally identifiable information ("Personal Information") you ("User", "you" or "your") may provide on the ByteEncode extension and any of its products or services (collectively, "Extension" or "Services").
+This privacy policy ("Policy") describes how Paweł Witkowski ByteEncode ("ByteEncode", "we", "us" or "our") collects, protects and uses the personally identifiable information ("Personal Information") you ("User", "you" or "your") may provide on the ByteEncode extension and any of its products or services (collectively, "Extension" or "Services").
 
 ## Collection of personal information
 We receive and store any information you knowingly provide to us when you fill any online forms in the Extension. You can choose not to provide us with certain information, but then you may not be able to take advantage of some of the Extension's features.
