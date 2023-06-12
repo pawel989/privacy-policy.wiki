@@ -1,5 +1,3 @@
-# Privacy Policy
-
 ## Introduction
 This privacy policy ("Policy") describes how ByteEncode ("ByteEncode", "we", "us" or "our") collects, protects and uses the personally identifiable information ("Personal Information") you ("User", "you" or "your") may provide on the ByteEncode extension and any of its products or services (collectively, "Extension" or "Services").
 
